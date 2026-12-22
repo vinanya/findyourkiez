@@ -194,10 +194,10 @@ a{color:#2f6fa3}
 #gl .case{stroke:#fff;stroke-width:6.5}
 #gl .ln{stroke-width:3.6}
 .stnote{display:none;font-size:13px;color:var(--ink3);margin:6px 0 0}
-.tgroups{display:flex;flex-wrap:nowrap;gap:12px 18px;overflow-x:auto;padding:2px 2px 5px;scrollbar-width:thin}
-.tgroups .pills{flex-wrap:nowrap}
+.tgroups{display:flex;flex-direction:column;gap:7px;padding:2px 0 5px}
+.tgroups .pills{flex-wrap:wrap}
 .tgroups .pills button{padding:0 11px;font-size:13px}
-.tgroup{display:grid;gap:3px;align-content:start;flex:none}
+.tgroup{display:grid;grid-template-columns:120px minmax(0,1fr);gap:8px;align-items:center}
 .glabel{font-size:11.5px;color:var(--ink3)}
 .find{margin-left:auto;display:block;width:min(340px,100%)}
 .find input{font:inherit;font-size:15px;width:100%;min-height:40px;padding:0 16px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink)}
@@ -274,6 +274,7 @@ a{color:#2f6fa3}
   .exploreline .sub{font-size:13px}
   .levelrow{gap:6px 10px}
   .levelrow .find{height:34px}
+  .tgroup{grid-template-columns:1fr;gap:3px}
 }
 </style>
 <main class="band main">
