@@ -177,7 +177,8 @@ a{color:#2f6fa3}
 
 <style>
 .main{padding-top:0}
-.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start;margin-top:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:stretch;margin-top:12px}
+.grid>div:first-child{display:flex;flex-direction:column;min-height:0}
 #map{width:100%;height:auto;display:block}
 #gn path{transition:none!important}
 #map .outline path{fill:none!important;stroke:#fff;stroke-width:4.5;pointer-events:none}
@@ -205,7 +206,7 @@ a{color:#2f6fa3}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:700px){.find{margin-left:0;width:100%}}
 @media(max-width:600px){#map .nm,#map .vl{display:none}#map .vm{display:inline}}
-.legend{margin-top:10px;max-width:480px}
+.legend{margin-top:auto;padding-top:18px;max-width:480px}
 .levelrow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:8px}
 .levelrow span{font-size:14px;color:var(--ink2)}
 .levelrow .pills button{min-height:32px;font-size:13px;padding:0 12px}
@@ -247,17 +248,17 @@ a{color:#2f6fa3}
 #dtable th[aria-sort] button{color:var(--ink);font-weight:600}
 #dtable tr.on td,#dtable tr.on th{background:#fff8c9}
 .legend .ends{display:flex;justify-content:space-between;font-size:13px;color:var(--ink3);margin-top:4px}
-.panel{background:var(--tile);border:0;border-radius:20px;padding:clamp(18px,2vw,26px)}
+.panel{background:var(--tile);border:0;border-radius:20px;padding:clamp(18px,2vw,24px);max-height:720px;overflow-y:auto;scrollbar-width:thin}
 .panel h3.name{font-family:"Geist",sans-serif;font-size:clamp(24px,2.4vw,32px);margin:0;font-weight:600;line-height:1.05}
-.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:12px 0 2px}
+.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:8px 0 2px}
 .big b{font-family:"Geist",sans-serif;font-size:clamp(40px,4.2vw,56px);line-height:1;font-weight:600;letter-spacing:-0.01em;font-variant-numeric:proportional-nums}
 .big span,.rank{color:var(--ink2)}
 .rank{font-size:15px;margin:2px 0 8px}
-.facts{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;margin:0;padding:12px 0;border-top:1px solid var(--rule)}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin:0;padding:8px 0;border-top:1px solid var(--rule)}
 .facts dt{color:var(--ink2)}
 .facts dd{margin:0;text-align:right;font-weight:500}
 .facts small{font-weight:400;color:var(--ink3);font-size:13px;margin-left:3px}
-.panel h4{font-size:15px;margin:16px 0 8px;font-weight:600}
+.panel h4{font-size:15px;margin:12px 0 6px;font-weight:600}
 .agebar{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:2px}
 .agebar i{display:block;height:100%}
 .agekey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 10px;margin-top:8px;font-size:13px;color:var(--ink2)}
