@@ -149,10 +149,10 @@ a{color:#2f6fa3}
   </div>
 </header>
 <style>
-.ticker{overflow:hidden;border-top:1px solid #ff2bd6;border-bottom:1px solid #ff2bd6;padding:8px 0;font-size:13px;color:#231020;background:#ff2bd6;white-space:nowrap;box-shadow:0 0 14px rgba(255,43,214,.32)}
+.ticker{overflow:hidden;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:7px 0;font-size:13px;color:var(--ink2);white-space:nowrap}
 .ticker div{display:inline-flex;gap:48px;padding-left:48px;animation:tick 60s linear infinite}
 .ticker:hover div{animation-play-state:paused}
-.ticker b{color:#231020;font-weight:600;text-shadow:0 0 8px rgba(255,255,255,.45)}
+.ticker b{color:var(--ink);font-weight:500}
 @keyframes tick{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.ticker{overflow-x:auto}.ticker div{animation:none}}
 .kdetails summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
