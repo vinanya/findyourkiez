@@ -289,7 +289,12 @@ a{color:#2f6fa3}
   .exploreline .sub{font-size:13px}
   .levelrow{gap:6px 10px}
   .levelrow .find{height:34px}
-  .tgroup{grid-template-columns:1fr;gap:3px}
+  .tgroups{flex-direction:row;gap:10px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;scrollbar-width:none}
+  .tgroups::-webkit-scrollbar{display:none}
+  .tgroup{grid-template-columns:1fr;gap:3px;width:min(260px,78vw);flex:none;scroll-snap-align:start}
+  .tgroups .pills{flex-wrap:nowrap;overflow-x:auto;padding:1px 2px 4px;scrollbar-width:none}
+  .tgroups .pills::-webkit-scrollbar{display:none}
+  .tgroups .pills button{flex:none}
 }
 </style>
 <main class="band main">
